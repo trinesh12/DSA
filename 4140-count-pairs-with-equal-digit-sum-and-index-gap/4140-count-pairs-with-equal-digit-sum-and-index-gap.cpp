@@ -37,7 +37,7 @@ public:
 
         for(int j = d; j < n; j++){
 
-            if(j-d >= 0) mpp[arr[j-d]]++;
+           mpp[arr[j-d]]++;
 
             cnt += mpp[arr[j]];
             
