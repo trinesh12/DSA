@@ -35,7 +35,7 @@ public:
         unordered_map<int, long long> mpp;
         long long cnt = 0;
 
-        for(int j = 0; j < n; j++){
+        for(int j = d; j < n; j++){
 
             if(j-d >= 0) mpp[arr[j-d]]++;
 
