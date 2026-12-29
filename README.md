@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/trinesh12/DSA/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/trinesh12/DSA/tree/master/0016-3sum-closest) |
+| [0035-search-insert-position](https://github.com/trinesh12/DSA/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/trinesh12/DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/trinesh12/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/trinesh12/DSA/tree/master/0045-jump-game-ii) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/trinesh12/DSA/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/trinesh12/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0367-valid-perfect-square](https://github.com/trinesh12/DSA/tree/master/0367-valid-perfect-square) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/trinesh12/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
