@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/trinesh12/DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/trinesh12/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/trinesh12/DSA/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/trinesh12/DSA/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/trinesh12/DSA/tree/master/0055-jump-game) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/trinesh12/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0130-surrounded-regions](https://github.com/trinesh12/DSA/tree/master/0130-surrounded-regions) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/trinesh12/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/trinesh12/DSA/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/trinesh12/DSA/tree/master/0046-permutations) |
 ## Bracket Sequences
 |  |
 | ------- |
