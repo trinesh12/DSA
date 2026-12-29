@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/trinesh12/DSA/tree/master/0415-add-strings) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/trinesh12/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2295-replace-elements-in-an-array](https://github.com/trinesh12/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/trinesh12/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/trinesh12/DSA/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/trinesh12/DSA/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/trinesh12/DSA/tree/master/0383-ransom-note) |
+| [0415-add-strings](https://github.com/trinesh12/DSA/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/trinesh12/DSA/tree/master/0443-string-compression) |
 | [0649-dota2-senate](https://github.com/trinesh12/DSA/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/trinesh12/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/trinesh12/DSA/tree/master/0012-integer-to-roman) |
 | [0319-bulb-switcher](https://github.com/trinesh12/DSA/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/trinesh12/DSA/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/trinesh12/DSA/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/trinesh12/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/trinesh12/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/trinesh12/DSA/tree/master/0877-stone-game) |
